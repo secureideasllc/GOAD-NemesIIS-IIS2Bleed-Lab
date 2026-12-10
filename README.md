@@ -343,17 +343,6 @@ This project is actively being developed and tested.
 - [x] Preliminary vulnerability assessment logic.
 - [x] Color-coded status summary.
 
-### In Progress / Planned
-
-- [ ] Complete fresh VM deployment testing.
-- [ ] Automatic GOAD configuration file modification.
-- [ ] VMware and Hyper-V deployment testing.
-- [ ] Automatic HTTPS configuration.
-- [ ] End-to-end HTTP/2 and HTTP/3 negotiation validation.
-- [ ] ASP.NET runtime verification.
-- [ ] Independent validation of vulnerability patch thresholds.
-- [ ] Vulnerability-specific confirmation checks.
-- [ ] Standalone PowerShell deployment script.
 
 ## Disclaimer
 
@@ -372,4 +361,4 @@ Back up your existing GOAD configuration and virtual machines before running the
 
 **Zach Tackett**
 
-Penetration Tester | Security Researcher
+Security Cosultant
